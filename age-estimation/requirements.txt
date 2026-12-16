@@ -1,0 +1,7 @@
+jupyterlab>=4,<5
+numpy<2
+pandas
+matplotlib
+tensorflow==2.15.1
+pillow
+scipy

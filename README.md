@@ -1,27 +1,15 @@
 # Вадим Носков · Data Science
 
-Семь учебных проектов Яндекс Практикума. Для каждого я сформулировал вопрос, описал способ проверки модели и указал, какие решения можно принять по результатам анализа.
+Семь учебных проектов Яндекс Практикума. В таблице приведены метрики из сохранённых результатов выполнения кода.
 
-| Проект | Результат | Ноутбук |
-| :--- | :--- | :--- |
-| [Прогноз температуры стали](steel-temperature/) | MAE 5,780 °C | [Код и графики](steel-temperature/notebook/steel-temperature.ipynb) |
-| [Виновность участников ДТП](collision-analysis/) | ROC-AUC 0,6814 | [Код и графики](collision-analysis/notebook/collision-analysis.ipynb) |
-| [Оценка возраста по фото](age-estimation/) | MAE 6,40 года на валидации | [Код и графики](age-estimation/notebook/age-estimation.ipynb) |
-| [Снижение покупательской активности](customer-activity/) | ROC-AUC 0,921 | [Код и графики](customer-activity/notebook/customer-activity.ipynb) |
-| [Спрос на такси на следующий час](taxi-demand/) | RMSE 34,80 заказа | [Код и графики](taxi-demand/notebook/taxi-demand.ipynb) |
-| [Удовлетворённость сотрудников и риск увольнения](employee-analytics/) | SMAPE 13,59% · ROC-AUC 0,929 | [Код и графики](employee-analytics/notebook/employee-analytics.ipynb) |
-| [Модерация комментариев](comment-moderation/) | F1 0,7867 | [Код и графики](comment-moderation/notebook/comment-moderation.ipynb) |
+| Проект | Результат | Тетрадь |
+|---|---|---|
+| [Прогноз температуры стали](steel-temperature/) | MAE 5,805 °C | [Открыть](steel-temperature/notebook/steel-temperature.ipynb) |
+| [Анализ ДТП](collision-analysis/) | ROC-AUC 0,6814 | [Открыть](collision-analysis/notebook/collision-analysis.ipynb) |
+| [Оценка возраста по фотографии](age-estimation/) | MAE 6,40 года на валидации | [Открыть](age-estimation/notebook/age-estimation.ipynb) |
+| [Снижение покупательской активности](customer-activity/) | ROC-AUC 0,921 | [Открыть](customer-activity/notebook/customer-activity.ipynb) |
+| [Спрос на такси](taxi-demand/) | RMSE 34,80 заказа | [Открыть](taxi-demand/notebook/taxi-demand.ipynb) |
+| [Удовлетворённость сотрудников и риск увольнения](employee-analytics/) | SMAPE 13,59% и ROC-AUC 0,929 | [Открыть](employee-analytics/notebook/employee-analytics.ipynb) |
+| [Модерация комментариев](comment-moderation/) | F1 0,7867 | [Открыть](comment-moderation/notebook/comment-moderation.ipynb) |
 
-## Что посмотреть в первую очередь
-
-- [Прогноз температуры стали](steel-temperature/) — CatBoost и расчёт признаков по семи таблицам SQLite.
-- [Виновность участников ДТП](collision-analysis/) — SQL, случайный лес и ограничения прогноза по данным об авариях.
-- [Оценка возраста по фото](age-estimation/) — дообучение ResNet50 и анализ ошибки по эпохам.
-- [Покупательская активность](customer-activity/) — как от объяснения прогнозов с помощью SHAP перейти к выбору группы для эксперимента.
-- [Спрос на такси](taxi-demand/) — как меняется оценка качества при сравнении с недельным прогнозом вместо последнего наблюдения.
-- [HR-аналитика](employee-analytics/) — как связать регрессию и классификацию через прогноз первой модели.
-- [Модерация](comment-moderation/) — как оценить долю пропусков и возможную нагрузку на модераторов.
-
-В каждой папке есть описание, `requirements.txt` и каталог `notebook/` с выполненной тетрадью. Для просмотра графиков и расчётов достаточно открыть файл `.ipynb`. Исходные учебные выборки распространяет организатор курса. Для повторного запуска нужны собственные копии данных.
-
-[Профиль автора](https://github.com/vadik911777)
+В каждой папке проекта есть описание, список зависимостей и инструкция по запуску. Учебные данные в репозиторий не включены.
